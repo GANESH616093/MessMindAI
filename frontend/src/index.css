@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-cream-50 text-slate-800 font-sans antialiased; }
+  h1, h2, h3 { @apply font-display; }
+}
+@layer components {
+  .card { @apply bg-white rounded-2xl border border-brand-100/70 shadow-soft; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition active:scale-[.98] disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-brand-700 text-white hover:bg-brand-800 shadow-sm; }
+  .btn-ghost { @apply btn bg-white text-brand-800 border border-brand-200 hover:bg-brand-50; }
+  .btn-danger { @apply btn bg-red-600 text-white hover:bg-red-700; }
+  .input { @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200; }
+  .label { @apply block text-xs font-semibold text-slate-500 mb-1; }
+  .th { @apply px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide text-slate-500 bg-brand-50/60; }
+  .td { @apply px-3 py-2 text-sm border-t border-slate-100; }
+}
+.recharts-default-tooltip { border-radius: 12px !important; border-color: #dcfce7 !important; }

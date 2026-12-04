@@ -1,0 +1,250 @@
+day,meal,dish,status
+Sunday,breakfast,Masala Dosa,confirmed
+Sunday,breakfast,Sambhar,confirmed
+Sunday,breakfast,Cold Sandwich,needs_confirmation
+Sunday,breakfast,Tomato Ketchup,confirmed
+Sunday,breakfast,Garlic Tomato Chutney,needs_confirmation
+Sunday,breakfast,Moth Bean Sprouts,needs_confirmation
+Sunday,breakfast,White Bread,confirmed
+Sunday,breakfast,Jam,confirmed
+Sunday,breakfast,One Sachet,needs_confirmation
+Sunday,breakfast,Cornflakes,confirmed
+Sunday,breakfast,Masala Tea,confirmed
+Sunday,breakfast,Coffee,confirmed
+Sunday,breakfast,Plain Milk,confirmed
+Sunday,lunch,Kara Kuzhambu,confirmed
+Sunday,lunch,Cabbage Poriyal,confirmed
+Sunday,lunch,Puliyodharai,confirmed
+Sunday,lunch,Pindi Chhole,confirmed
+Sunday,lunch,Aloo Pyaz Masaledar,confirmed
+Sunday,lunch,Plain Rice,confirmed
+Sunday,lunch,Boondi Raita,confirmed
+Sunday,lunch,Roti,confirmed
+Sunday,lunch,Pickled Salad,confirmed
+Sunday,snacks,Kulcha,confirmed
+Sunday,snacks,Nutri Gravy,confirmed
+Sunday,snacks,Tea,confirmed
+Sunday,snacks,Coffee,confirmed
+Sunday,dinner,Mysore Sambhar,confirmed
+Sunday,dinner,Zimikand Pulusu,confirmed
+Sunday,dinner,Plain Rice,confirmed
+Sunday,dinner,Moong Chhilka Dal,confirmed
+Sunday,dinner,Gatta Curry,confirmed
+Sunday,dinner,Bhuna Onion Pulao,confirmed
+Sunday,dinner,Roti,confirmed
+Sunday,dinner,Fryums,confirmed
+Sunday,dinner,Gulab Jamun,confirmed
+Monday,breakfast,Stuffed Mix Prantha,confirmed
+Monday,breakfast,Packed Curd,confirmed
+Monday,breakfast,Veg. Stuffed Toast,confirmed
+Monday,breakfast,Tomato Ketchup,confirmed
+Monday,breakfast,Idli with Sambhar,confirmed
+Monday,breakfast,Coconut Chutney,confirmed
+Monday,breakfast,Sweet Dalia,confirmed
+Monday,breakfast,Brown Bread,confirmed
+Monday,breakfast,Jam,confirmed
+Monday,breakfast,One Sachet,needs_confirmation
+Monday,breakfast,Cornflakes,confirmed
+Monday,breakfast,Masala Tea,confirmed
+Monday,breakfast,Coffee,confirmed
+Monday,breakfast,Plain Milk,confirmed
+Monday,lunch,Mudha Pappu,confirmed
+Monday,lunch,Tomato Meal Maker,confirmed
+Monday,lunch,Plain Rice,confirmed
+Monday,lunch,Dal Milijuli,confirmed
+Monday,lunch,Bhindi Masala,confirmed
+Monday,lunch,Veg Pulao,confirmed
+Monday,lunch,Plain Curd,confirmed
+Monday,lunch,Roti,confirmed
+Monday,lunch,Fryums,confirmed
+Monday,snacks,Momos (3 pc.),confirmed
+Monday,snacks,Garlic Chutney,confirmed
+Monday,snacks,Tea,confirmed
+Monday,snacks,Lemon Water,confirmed
+Monday,dinner,Majjiga Pulusu,confirmed
+Monday,dinner,Donda Kaya Fry,confirmed
+Monday,dinner,Soya Biryani,confirmed
+Monday,dinner,Yellow Dal Fry,confirmed
+Monday,dinner,Palak Paneer / Kadai,confirmed
+Monday,dinner,Plain Rice,confirmed
+Monday,dinner,Roti and Missi Roti,confirmed
+Monday,dinner,Green Salad,confirmed
+Monday,dinner,Semiya Kheer,confirmed
+Tuesday,breakfast,Poori,confirmed
+Tuesday,breakfast,Aloo Curry,confirmed
+Tuesday,breakfast,Black Chana Masala,confirmed
+Tuesday,breakfast,Tomato Ketchup,confirmed
+Tuesday,breakfast,Mysore Bonda,confirmed
+Tuesday,breakfast,South Tomato Chutney,confirmed
+Tuesday,breakfast,Moong Sprouts,confirmed
+Tuesday,breakfast,White Bread,confirmed
+Tuesday,breakfast,Jam,confirmed
+Tuesday,breakfast,Cornflakes,confirmed
+Tuesday,breakfast,Masala Tea,confirmed
+Tuesday,breakfast,Coffee,confirmed
+Tuesday,breakfast,Plain Milk,confirmed
+Tuesday,breakfast,Banana,confirmed
+Tuesday,lunch,Vankaya Curry,confirmed
+Tuesday,lunch,Mor Kuzhambu,confirmed
+Tuesday,lunch,Lemon Rice,confirmed
+Tuesday,lunch,Rajma,confirmed
+Tuesday,lunch,Mix Veg,confirmed
+Tuesday,lunch,Plain Rice,confirmed
+Tuesday,lunch,Mix-Veg Raita,confirmed
+Tuesday,lunch,Roti,confirmed
+Tuesday,lunch,Green Salad,confirmed
+Tuesday,snacks,Vada Pav,confirmed
+Tuesday,snacks,Tomato Ketchup,confirmed
+Tuesday,snacks,Tea,confirmed
+Tuesday,snacks,Coffee,confirmed
+Tuesday,dinner,Beerakaya Pappu,confirmed
+Tuesday,dinner,Vada Curry,confirmed
+Tuesday,dinner,Plain Rice,confirmed
+Tuesday,dinner,Sabut Masoor Dal,confirmed
+Tuesday,dinner,Mushroom Matar / Methi,confirmed
+Tuesday,dinner,Veg Dum Biryani,confirmed
+Tuesday,dinner,Roti,confirmed
+Tuesday,dinner,Green Salad,confirmed
+Tuesday,dinner,Besan Burfi,confirmed
+Wednesday,breakfast,Kulcha (Toasted),confirmed
+Wednesday,breakfast,Chana / Matar Gravy,confirmed
+Wednesday,breakfast,Vermicelli Upma,confirmed
+Wednesday,breakfast,Tomato Ketchup,confirmed
+Wednesday,breakfast,Mix Veg Utthapam,confirmed
+Wednesday,breakfast,Coconut Chutney,confirmed
+Wednesday,breakfast,Vegetable Dalia,confirmed
+Wednesday,breakfast,Brown Bread,confirmed
+Wednesday,breakfast,Jam,confirmed
+Wednesday,breakfast,One Sachet,needs_confirmation
+Wednesday,breakfast,Cornflakes,confirmed
+Wednesday,breakfast,Masala Tea,confirmed
+Wednesday,breakfast,Coffee,confirmed
+Wednesday,breakfast,Plain Milk,confirmed
+Wednesday,lunch,Tomato Pappu,confirmed
+Wednesday,lunch,Veg 65 / Mirchi Bajji,confirmed
+Wednesday,lunch,Bisi Belle Bath,confirmed
+Wednesday,lunch,Yellow Dal Fry,confirmed
+Wednesday,lunch,Louki / Tori Lababdar,confirmed
+Wednesday,lunch,Jeera Onion Pulao,confirmed
+Wednesday,lunch,Lauki Mint Raita,confirmed
+Wednesday,lunch,Roti,confirmed
+Wednesday,lunch,Fryums,confirmed
+Wednesday,snacks,Bombay Sandwich,confirmed
+Wednesday,snacks,Tomato Ketchup,confirmed
+Wednesday,snacks,Tea,confirmed
+Wednesday,snacks,Rooh Afza,confirmed
+Wednesday,dinner,Tamarind Rasam,confirmed
+Wednesday,dinner,Potato Peas Poriyal,confirmed
+Wednesday,dinner,Plain Rice,confirmed
+Wednesday,dinner,Maah Ki Dal,confirmed
+Wednesday,dinner,Aloo Bengan Chokha,confirmed
+Wednesday,dinner,Jeera Rice,confirmed
+Wednesday,dinner,Roti / Litti,confirmed
+Wednesday,dinner,Fryums,confirmed
+Wednesday,dinner,Rasgulla,confirmed
+Thursday,breakfast,Plain Prantha,confirmed
+Thursday,breakfast,Aloo Bhujia,confirmed
+Thursday,breakfast,Vegetable Macaroni,confirmed
+Thursday,breakfast,Tomato Ketchup,confirmed
+Thursday,breakfast,Minapa Punugulu,confirmed
+Thursday,breakfast,Peanut Chutney,confirmed
+Thursday,breakfast,Black Chana Sprouts,confirmed
+Thursday,breakfast,White Bread,confirmed
+Thursday,breakfast,Jam,confirmed
+Thursday,breakfast,Cornflakes,confirmed
+Thursday,breakfast,Masala Tea,confirmed
+Thursday,breakfast,Coffee,confirmed
+Thursday,breakfast,Plain Milk,confirmed
+Thursday,breakfast,Seasonal Fruit,confirmed
+Thursday,lunch,Pachi Pulusu,confirmed
+Thursday,lunch,Mix Veg Poriyal,confirmed
+Thursday,lunch,Plain Rice,confirmed
+Thursday,lunch,Punjabi Kadhi Pakoda,confirmed
+Thursday,lunch,Aloo Mutter Gravy,confirmed
+Thursday,lunch,Majjiga Pulusu,confirmed
+Thursday,lunch,Roti,confirmed
+Thursday,lunch,Green Salad,confirmed
+Thursday,snacks,Hakka Noodles,confirmed
+Thursday,snacks,Tomato Ketchup,confirmed
+Thursday,snacks,Tea,confirmed
+Thursday,snacks,Coffee,confirmed
+Thursday,dinner,Kandhi Pappu,confirmed
+Thursday,dinner,Meal Maker Curry,confirmed
+Thursday,dinner,Plain Rice,confirmed
+Thursday,dinner,Dal Palak,confirmed
+Thursday,dinner,Paneer Do Pyaza,confirmed
+Thursday,dinner,Matar Pulao,confirmed
+Thursday,dinner,Roti,confirmed
+Thursday,dinner,Green Salad,confirmed
+Thursday,dinner,Moong Halwa / Ice Cream,confirmed
+Friday,breakfast,Stuffed Mooli/Onion Prantha,confirmed
+Friday,breakfast,Packed Curd,confirmed
+Friday,breakfast,Aloo Bonda,confirmed
+Friday,breakfast,Tomato Ketchup,confirmed
+Friday,breakfast,Vegetable Rawa Upma,confirmed
+Friday,breakfast,Tomato Gojju,confirmed
+Friday,breakfast,Mix Dal Sprouts,confirmed
+Friday,breakfast,Brown Bread,confirmed
+Friday,breakfast,Jam,confirmed
+Friday,breakfast,One Sachet,needs_confirmation
+Friday,breakfast,Cornflakes,confirmed
+Friday,breakfast,Masala Tea,confirmed
+Friday,breakfast,Coffee,confirmed
+Friday,breakfast,Plain Milk,confirmed
+Friday,lunch,Sambhar,confirmed
+Friday,lunch,Bagara Baingan,confirmed
+Friday,lunch,Plain Rice,confirmed
+Friday,lunch,Black Channa,confirmed
+Friday,lunch,Mix Veg Kofta,confirmed
+Friday,lunch,Veg Pulao,confirmed
+Friday,lunch,Fruit Raita,confirmed
+Friday,lunch,Roti,confirmed
+Friday,lunch,Pickled Salad,confirmed
+Friday,snacks,Bread Pakoda,confirmed
+Friday,snacks,Tomato Ketchup,confirmed
+Friday,snacks,Tea,confirmed
+Friday,snacks,Aam Panna,confirmed
+Friday,dinner,Tomato Rasam,confirmed
+Friday,dinner,Bhindi Pulusu,confirmed
+Friday,dinner,Tomato Rice,confirmed
+Friday,dinner,Arhar Dal,confirmed
+Friday,dinner,Mix Veg,confirmed
+Friday,dinner,Plain Rice,confirmed
+Friday,dinner,Roti and Ajwain Roti,confirmed
+Friday,dinner,Fryums,confirmed
+Friday,dinner,Balushahi,confirmed
+Saturday,breakfast,Soya Paneer Prantha,needs_confirmation
+Saturday,breakfast,Pickle,needs_confirmation
+Saturday,breakfast,Sweet Dalia,confirmed
+Saturday,breakfast,Mede Vada with Sambhar,needs_confirmation
+Saturday,breakfast,Peanut Chutney,confirmed
+Saturday,breakfast,Mixed Cut Fruits,needs_confirmation
+Saturday,breakfast,White Bread,confirmed
+Saturday,breakfast,Jam,confirmed
+Saturday,breakfast,One Sachet,needs_confirmation
+Saturday,breakfast,Cornflakes,confirmed
+Saturday,breakfast,Masala Tea,confirmed
+Saturday,breakfast,Coffee,confirmed
+Saturday,breakfast,Plain Milk,confirmed
+Saturday,lunch,Senaga Pappu,confirmed
+Saturday,lunch,Paruppu Urundai Kulambu,confirmed
+Saturday,lunch,Khuska,needs_confirmation
+Saturday,lunch,Matar Paneer / Matar Mushroom,confirmed
+Saturday,lunch,Arbi Ajwaini Masala,confirmed
+Saturday,lunch,Plain Rice,confirmed
+Saturday,lunch,Dahi Bhalla,confirmed
+Saturday,lunch,Roti,confirmed
+Saturday,lunch,Green Salad and (cut off - confirm),needs_confirmation
+Saturday,snacks,Samosa,confirmed
+Saturday,snacks,Tomato Ketchup,confirmed
+Saturday,snacks,Tea,confirmed
+Saturday,snacks,Coffee,confirmed
+Saturday,dinner,Vengaya Sambhar (Onion),confirmed
+Saturday,dinner,Artikai Vepudu,needs_confirmation
+Saturday,dinner,Soya & Matar Dum Biryani,confirmed
+Saturday,dinner,Rajma,confirmed
+Saturday,dinner,Aloo Shimla,needs_confirmation
+Saturday,dinner,Plain Rice,confirmed
+Saturday,dinner,Roti,confirmed
+Saturday,dinner,Green Salad,confirmed
+Saturday,dinner,Kheer,confirmed
