@@ -1,0 +1,72 @@
+import { useState } from 'react'
+import { Bar, BarChart, CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
+import { Loader2, RefreshCw } from 'lucide-react'
+import { api, useApi } from '../api.js'
+import { Badge, COLORS, Card, ErrorBox, Loading, MEAL_LABEL, Notice, PageHead, SimBanner, Table, fmt } from '../components/ui.jsx'
+
+const TARGET = { attendance: 'Attendance (students per meal)', dish_demand: 'Dish demand (grams per student)' }
+
+export default function Forecast() {
+  const wk = useApi('/forecast/week')
+  const mod = useApi('/models')
+  const [busy, setBusy] = useState(false)
+  const [msg, setMsg] = useState(null)
+
+  const retrain = async () => {
+    setBusy(true); setMsg(null)
+    try {
+      const r = await api('/models/train', { method: 'POST' })
+      setMsg(r.trained ? { t: 'ok', m: `Retrained on ${r.data_source} data. Cut-off for hold-out: ${r.cutoff_date}.` } : { t: 'warn', m: r.reason })
+      mod.reload(); wk.reload()
+    } catch (e) { setMsg({ t: 'err', m: e.message }) } finally { setBusy(false) }
+  }
+  if (wk.loading || mod.loading) return <Loading text="Loading forecasts and model metrics..." />
+  if (wk.error || mod.error) return <ErrorBox error={wk.error || mod.error} onRetry={() => { wk.reload(); mod.reload() }} />
+
+  const days = [...new Set(wk.data.map((r) => r.date))]
+  const chart = days.map((d) => ({ date: d, ...Object.fromEntries(wk.data.filter((r) => r.date === d).map((r) => [r.meal, r.predicted])) }))
+  const m = mod.data
+  const simulated = Object.values(m.latest).flat().some((r) => (r.data_source || '').startsWith('simulated'))
+
+  return (
+    <div className="space-y-6">
+      <PageHead title="Forecast & model performance" sub="7-day attendance forecast, model comparison against a historical-average baseline, and live monitoring">
+        <button className="btn-primary" onClick={retrain} disabled={busy}>{busy ? <Loader2 className="animate-spin" size={16} /> : <RefreshCw size={16} />}Retrain models</button>
+      </PageHead>
+      <SimBanner status={m.data_status} />
+      <Notice type={msg?.t === 'ok' ? 'ok' : msg?.t === 'warn' ? 'warn' : 'err'}>{msg?.m}</Notice>
+
+      <Card title="Predicted attendance - next 7 days">
+        <div className="h-72"><ResponsiveContainer><LineChart data={chart}>
+          <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" /><XAxis dataKey="date" tickFormatter={fmt.date} tick={{ fontSize: 11 }} /><YAxis tick={{ fontSize: 11 }} /><Tooltip /><Legend formatter={(v) => MEAL_LABEL[v]} />
+          <Line dataKey="breakfast" stroke={COLORS.lime} strokeWidth={2} /><Line dataKey="lunch" stroke={COLORS.dark} strokeWidth={2} /><Line dataKey="snacks" stroke={COLORS.amber} strokeWidth={2} /><Line dataKey="dinner" stroke={COLORS.sky} strokeWidth={2} />
+        </LineChart></ResponsiveContainer></div>
+        <p className="mt-2 text-xs text-slate-500">Model for each point: {[...new Set(wk.data.map((r) => `${r.model} (${r.mode})`))].join(', ')}</p>
+      </Card>
+
+      {Object.entries(m.latest).map(([target, rows]) => (
+        <Card key={target} title={`Model comparison - ${TARGET[target] || target}`} pad={false}>
+          <div className="p-5 pb-0 text-xs text-slate-500">Trained {rows[0]?.trained_at} on <b>{rows[0]?.data_source}</b> data. Model chosen by time-series cross-validation RMSE; the metrics below are on a later, untouched hold-out period.</div>
+          <div className="p-5"><Table head={['Model', 'CV RMSE', 'Hold-out MAE', 'Hold-out RMSE', 'R²', 'WAPE', 'Train / test rows', '']}>
+            {rows.map((r) => (
+              <tr key={r.model_name} className={r.selected ? 'bg-brand-50/60' : ''}>
+                <td className="td font-semibold">{r.model_name}</td><td className="td">{fmt.n(r.cv_rmse, 2)}</td><td className="td">{fmt.n(r.mae, 2)}</td><td className="td">{fmt.n(r.rmse, 2)}</td>
+                <td className="td">{fmt.n(r.r2, 3)}</td><td className="td">{r.wape == null ? '-' : (r.wape * 100).toFixed(1) + '%'}</td><td className="td">{r.n_train} / {r.n_test}</td>
+                <td className="td">{r.selected ? <Badge tone="green">selected</Badge> : ''}{r.note && <span className="text-xs text-amber-700">{r.note}</span>}</td>
+              </tr>
+            ))}
+          </Table></div>
+          <div className="h-56 px-5 pb-5"><ResponsiveContainer><BarChart data={rows.filter((r) => r.rmse != null)}>
+            <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" /><XAxis dataKey="model_name" tick={{ fontSize: 11 }} /><YAxis tick={{ fontSize: 11 }} /><Tooltip /><Legend />
+            <Bar dataKey="mae" name="MAE" fill={COLORS.green} radius={[6, 6, 0, 0]} /><Bar dataKey="rmse" name="RMSE" fill={COLORS.dark} radius={[6, 6, 0, 0]} />
+          </BarChart></ResponsiveContainer></div>
+        </Card>
+      ))}
+      {simulated && <Notice type="warn"><b>Read these numbers with care.</b> The models were trained and tested on simulated data whose patterns were generated by rules. High R² here shows the pipeline works - it does <b>not</b> predict how accurate it will be on real university records. Enter real records and retrain to obtain honest metrics.</Notice>}
+
+      <Card title="Live monitoring: mean absolute error of stored forecasts vs recorded actuals">
+        {m.live_error_by_meal.length ? <Table head={['Meal', 'Compared forecasts', 'MAE (students)']}>{m.live_error_by_meal.map((r) => <tr key={r.meal}><td className="td font-semibold">{MEAL_LABEL[r.meal]}</td><td className="td">{r.n}</td><td className="td">{r.mae}</td></tr>)}</Table> : <p className="text-sm text-slate-400">No forecast/actual pairs yet.</p>}
+      </Card>
+    </div>
+  )
+}
